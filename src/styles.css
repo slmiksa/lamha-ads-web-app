@@ -186,6 +186,18 @@
     color: oklch(1 0 0);
   }
 
+  .social-icon-insta {
+    background-image: radial-gradient(
+      circle at 30% 110%,
+      oklch(0.96 0.19 100) 0%,
+      oklch(0.96 0.19 100) 6%,
+      oklch(0.7 0.22 25) 42%,
+      oklch(0.55 0.24 335) 62%,
+      oklch(0.5 0.22 265) 92%
+    );
+    color: oklch(1 0 0);
+  }
+
   .social-icon-youtube {
     background-color: oklch(0.6 0.24 27);
     color: oklch(1 0 0);
