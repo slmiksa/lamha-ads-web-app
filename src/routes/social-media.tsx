@@ -56,7 +56,7 @@ const socials = [
   },
   {
     label: "تابعنا في تيك توك",
-    href: "https://www.tiktok.com/@lamha.ads?_r=1&_t=ZS-99xGPSmqiPo",
+    href: "https://www.tiktok.com/@lamhaads",
     theme: "social-icon-dark social-icon-tiktok",
     icon: <path d={TIKTOK_PATH} />,
   },
