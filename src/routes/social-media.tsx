@@ -38,7 +38,7 @@ const INSTAGRAM_PATH =
 const socials = [
   {
     label: "تابعنا في سناب شات",
-    href: "https://snapchat.com/t/K6xnxfZw",
+    href: "https://snapchat.com/t/03UeUpdV",
     theme: "social-icon-snap",
     icon: <path d={SNAPCHAT_PATH} />,
   },
