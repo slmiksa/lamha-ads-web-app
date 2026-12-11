@@ -16,19 +16,20 @@ export type Database = {
     Tables: {
       site_content: {
         Row: {
-          content: Json
+          content: NonNullable<Json>
           id: string
           password_hash: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
-          content?: Json
+          content?: NonNullable<Json>
           id?: string
           password_hash: string
           updated_at?: string
         }
         Update: {
-          content?: Json
+          content?: NonNullable<Json>
           id?: string
           password_hash?: string
           updated_at?: string
@@ -44,7 +45,10 @@ export type Database = {
         Args: { _current_password: string; _new_password: string }
         Returns: boolean
       }
-      get_published_site_content: { Args: never; Returns: Json }
+      get_published_site_content: {
+        Args: Record<PropertyKey, never>
+        Returns: Json
+      }
       publish_site_content: {
         Args: { _content: Json; _password: string }
         Returns: string
