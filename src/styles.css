@@ -47,28 +47,28 @@
   --card-foreground: oklch(0.22 0.02 165);
   --popover: oklch(1 0 0);
   --popover-foreground: oklch(0.22 0.02 165);
-  --primary: oklch(0.63 0.16 155);
+  --primary: oklch(0.47 0.09 162);
   --primary-foreground: oklch(0.99 0.005 160);
-  --primary-soft: oklch(0.95 0.055 155);
+  --primary-soft: oklch(0.95 0.03 160);
   --secondary: oklch(0.975 0.018 155);
   --secondary-foreground: oklch(0.28 0.02 165);
   --muted: oklch(0.96 0.008 160);
   --muted-foreground: oklch(0.52 0.015 165);
   --accent: oklch(0.95 0.03 158);
   --accent-foreground: oklch(0.28 0.03 165);
-  --gold: oklch(0.78 0.13 82);
+  --gold: oklch(0.81 0.13 88);
   --destructive: oklch(0.62 0.2 25);
   --destructive-foreground: oklch(0.98 0 0);
   --border: oklch(0.91 0.025 155);
   --input: oklch(0.9 0.012 160);
-  --ring: oklch(0.62 0.14 158);
+  --ring: oklch(0.47 0.09 162);
   --social-background: oklch(0.485 0.056 161.6);
   --social-foreground: oklch(1 0 0);
 
-  --gradient-brand: linear-gradient(135deg, oklch(0.68 0.14 158), oklch(0.56 0.13 162));
+  --gradient-brand: linear-gradient(135deg, oklch(0.58 0.1 162), oklch(0.36 0.07 165));
   --gradient-hero: linear-gradient(145deg, oklch(1 0 0) 0%, oklch(0.97 0.035 155) 55%, oklch(0.93 0.07 155) 100%);
-  --gradient-gold: linear-gradient(135deg, oklch(0.85 0.13 85), oklch(0.7 0.12 70));
-  --shadow-glow: 0 34px 80px -34px color-mix(in oklab, oklch(0.62 0.14 158) 55%, transparent);
+  --gradient-gold: linear-gradient(135deg, oklch(0.9 0.11 92), oklch(0.74 0.12 82));
+  --shadow-glow: 0 34px 80px -34px color-mix(in oklab, oklch(0.47 0.09 162) 55%, transparent);
   --shadow-card: 0 24px 60px -38px oklch(0.3 0.06 160 / 42%);
   --shadow-float: 0 18px 45px -22px oklch(0.3 0.06 160 / 34%);
   --shadow-social: 0 12px 30px -14px oklch(0.1 0.03 160 / 50%);
@@ -114,7 +114,7 @@
 }
 
 @utility text-gradient-brand {
-  background: linear-gradient(120deg, oklch(0.66 0.15 158), oklch(0.48 0.12 165));
+  background: linear-gradient(120deg, oklch(0.55 0.1 162), oklch(0.72 0.12 85));
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;

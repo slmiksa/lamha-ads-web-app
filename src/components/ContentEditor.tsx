@@ -113,9 +113,24 @@ const LABELS: Record<string, string> = {
   en: "النص الإنجليزي",
   paras: "الفقرات",
   list: "القائمة",
+  pricing: "بطاقة السعر (أعلى الصفحة)",
+  price: "السعر",
+  oldPrice: "السعر قبل التخفيض",
+  why: "ليش لمحة (المقارنة)",
+  otherTitle: "عنوان العمود الأول",
+  other: "نقاط العمود الأول",
+  lamhaTitle: "عنوان عمود لمحة",
+  lamha: "نقاط عمود لمحة",
+  qr: "كود الخصم QR",
+  zoomImage: "صورة التكبير",
+  caption: "تعليق الصورة",
+  packagePrices: "أسعار الباقات",
+  match: "كلمة من اسم الباقة",
+  unit: "الوحدة",
+  addon: "سطر الإضافة (المميّز)",
 };
 
-const IMAGE_KEYS = new Set(["logo", "favicon", "ogImage", "image", "img", "src"]);
+const IMAGE_KEYS = new Set(["logo", "favicon", "ogImage", "image", "img", "src", "zoomImage"]);
 const LONG_KEYS = new Set(["desc", "description", "a", "text", "subtitle", "intro", "ogDescription", "note", "lines", "paras", "list", "bullets"]);
 const MAX_IMAGE_DIMENSION = 1280;
 const MAX_IMAGE_FILE_BYTES = 8_000_000;
