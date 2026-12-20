@@ -61,6 +61,12 @@ function Nav({ c }: { c: SiteContent }) {
               {i.label}
             </a>
           ))}
+          <Link
+            to="/social-media"
+            className="rounded-xl px-3 py-2 transition-colors hover:bg-primary-soft hover:text-primary"
+          >
+            تابعنا عبر السوشال ميديا
+          </Link>
         </nav>
         <div className="flex shrink-0 items-center gap-2">
           <Link
